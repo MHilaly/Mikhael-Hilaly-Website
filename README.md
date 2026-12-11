@@ -20,7 +20,7 @@ A professional portfolio focused on data analytics, applied AI, and opportunitie
 - `scripts/validate.py`: dependency-free content and asset checks.
 - `.github/workflows/validate.yml`: validation on pushes to main and pull requests.
 
-The other original root-level resume PDFs and photographs are retained for existing links. New links should always use the canonical PDF in `assets/`.
+All four root-level resume PDF paths are compatibility copies of the current approved resume, retained for existing links. Original photographs remain available. New resume links should always use the canonical PDF in `assets/`, with the same version query on every button to refresh browser caches after an update.
 
 ## Local development
 
@@ -46,7 +46,7 @@ The checks cover HTML structure, unique anchors, linked local files, PDF signatu
 
 1. Preserve the cross-industry career positioning: lead with data analytics, applied AI, business problem-solving, and transferable skills. Keep sports as a project domain and personal interest. Use a timeline only for work experience: Scoop, PlanYear, and Galileo. COOP is education/training, alongside USC and Sports Business Classroom in Education & professional development. Present those programs and the separate Chess Club leadership role as ordinary cards. Use dates from the approved source. Verify new facts against the latest resume or project source. Do not invent results, employment dates, or links. A fellowship with an expected completion date must remain described as in progress.
 2. Keep WBB inside the Sports analytics & simulation section, with all sports projects above Business, transit & nonprofit analytics. GM Universe has a full-width playable project card immediately below WBB and above the four other sports research cards. The IVY capstone leads the business/transit/nonprofit section, followed by COOP's CTA study, hotel, and nonprofit cards. Keep the total portfolio-project count consistent: ten projects. Include the question, contribution, findings, and methods. Link supporting work only when visitors can access it and public sharing is authorized. State model and research limitations next to performance metrics.
-3. Replace both current resume copies with the same approved PDF. Verify it opens, then align experience, education, skills, and contact details in the HTML. Do not overwrite the other archived PDFs unless requested.
+3. Keep all five public resume PDF paths synchronized with the same approved file, as requested by the user on December 10, 2026. Verify byte-for-byte hashes, refresh the version query on all resume buttons, and verify the public URLs after deployment. Check experience, education, skills, and contact details against the source; do not infer graduation from an expected completion date.
 4. Preserve section IDs (`home`, `projects`, `about`, `experience`, `education`, `leadership`, `resume`, `contact`) and the GitHub Pages address. Keep personal contact details intentional and avoid adding analytics/tracking services without a request.
 5. Run validation, review the diff, commit, and push to `main`. GitHub Pages publishes the updated branch through the existing configuration. Check the public page and PDF after deployment; a successful push alone is not evidence that Pages has finished.
 6. If a release needs to be undone, revert its commit and publish the revert. Do not force-push shared history.
@@ -83,7 +83,7 @@ The portfolio narrative leads with AI/data experience. The project collection pr
 
 ## IVY capstone and resume update — November 25, 2026
 
-- Current approved resume: `COOP Resume Final.pdf`, supplied by the user on November 25, 2026. Both public copies are unchanged, byte-for-byte copies: 98,204 bytes, SHA-256 `e9adc643ce29b718c2a8a860572ff746fce10342d4706e38e11704e5a97b3d01`. Rendered and checked as a one-page PDF with its embedded links retained.
+- Previously approved source: `COOP Resume Final.pdf`, supplied by the user on November 25, 2026. Byte-for-byte identical to the December 10 approved file documented below: 98,204 bytes, SHA-256 `e9adc643ce29b718c2a8a860572ff746fce10342d4706e38e11704e5a97b3d01`. Rendered and checked as a one-page PDF with its embedded links retained.
 - Aligned Scoop's role title and May–August 2025 dates, PlanYear's title and work descriptions, and COOP's education summary with this resume. Added the Google AI Professional Certificate and Google Data Analytics Professional Certificate under education. COOP remains in progress with expected completion in December 2026.
 - IVY project at `#ivy-project`: a COOP capstone simulation, October–November 2026. The cohort compared four product lines; Mikhael's five-person pod focused on Premium Membership. His verified contribution covers Fitbit competitor research and synthesis of 50 reviews (25 per app store), feature and price comparisons, and recommendations. The team's broader IVY evidence comprised 1,000 Wellness Coach reviews. Do not attribute that entire dataset to Mikhael alone.
 - Sources read from the user's Drive: `C686 Final Capstone Presentation` (modified November 24), `Cohort_ProductInvestmentMemo_v2` (November 23), and `IVY Improvement — Mikhael’s Fitbit Research & Presentation Brief` (November 16). The final direction is to defer Premium R&D while retaining existing coaching, then revisit after app reliability and verified paid-cohort measures are available. Earlier “Improve” drafts do not override the final recommendation.
@@ -101,6 +101,13 @@ The portfolio narrative leads with AI/data experience. The project collection pr
 - Photo: `assets/coop-midcycle-presentation.webp`, 1600 × 1200, 154,660 bytes. Preserves the complete composition and orientation.
 - Video: `assets/coop-midcycle-presentation.mp4`, 1280 × 720, about 18 seconds, 3,440,435 bytes. Converted from iPhone HEVC/HLG to browser-compatible H.264/AAC with SDR tone mapping and fast-start metadata. Source files remain untouched.
 - The player uses native controls, inline playback, a still poster, and `preload="none"`; no autoplay. The nearby caption describes the presentation topic. Media files omit original device metadata. Photos for the separate IVY project can be added when supplied.
+
+## Resume verification — December 10, 2026
+
+- Current user-approved source: `Mikhael Hilaly - COOP Resume with CTA (1).pdf`. One page, 98,204 bytes, SHA-256 `e9adc643ce29b718c2a8a860572ff746fce10342d4706e38e11704e5a97b3d01`. The supplied file is identical to the previously published canonical resume and its `Mikhael_Hilaly_Resume.docx.pdf` compatibility copy; no PDF content or links were rewritten.
+- Updated the three remaining legacy URLs to serve the same approved PDF: `Hilaly_Mikhael_Spring_2026_Resume.docx.pdf`, `Hilaly_Mikhael_Spring_2026_Resume (2).pdf`, and `Hilaly, Mikhael Resume.pdf`. All five public resume paths now match. Preserve the old paths so previously shared links continue to work.
+- All three site PDF buttons use `assets/Mikhael_Hilaly_Resume.pdf?v=20261210`. The navigation's Resume anchor continues to lead to the resume section. The visible note now records verification in December 2026.
+- The supplied resume still says COOP completion is expected in December 2026, and contains WBB and CTA projects rather than IVY. Do not mark the fellowship completed without confirmation. Its CTA findings include Sunday crime per trip 61% above weekdays and 15 stations accounting for 42% of station crime; these are possible additions to the portfolio, not new claims to infer or automatically publish during a resume-link update.
 
 ## Contact form
 
